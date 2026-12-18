@@ -1,3 +1,6 @@
+#--deriving the given number square and cube----
+
+
 a = int(input("enter the number :"))
 #how i write this first 
 #print(a*a)
