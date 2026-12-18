@@ -14,3 +14,9 @@ print(x)
 print(10>5 and 5==5)
 print(10<5 or 5==5)
 print(not(10>5))
+
+name = "deepti"
+
+print("d" in name)
+print("Z" in name)
+print("f" not in name)
