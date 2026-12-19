@@ -3,9 +3,7 @@ for i in range (1,21):
     print(i)
 
 #--program2---
-for i in range (0,50,2):
-    if i==0:
-        continue
+for i in range (2,51,2):
     print(i)
 
 #--program3---
